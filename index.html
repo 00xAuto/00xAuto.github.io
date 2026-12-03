@@ -254,6 +254,13 @@ html, body, .page, .page * {
 <section id="research">
   <h2>Latest research</h2>
   <ul class="research-list">
+    <li class="research-item">
+      <a href="https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup/tree/main" target="_blank" class="research-title">
+        RTCore64.sys : CVE-2019-16098 <span class="tag cve">CVE</span><span class="tag kernel">Kernel</span>
+      </a>
+      <div class="research-desc">Another Data only attack in a driver that is famously used for BYOVD cases. It takes input in a really interesting way...</div>
+    </li>
+
      <li class="research-item">
       <a href="https://github.com/00xAuto/FortiShield.sys-Full-Documentation-CVE-2015-5736" target="_blank" class="research-title">
         FortiShield.sys : CVE-2015-5736 <span class="tag cve">CVE</span><span class="tag kernel">Kernel</span>
@@ -281,12 +288,6 @@ html, body, .page, .page * {
       <code>HalDispatchTable+4</code> to redirect <code>NtQueryIntervalProfile</code> into shellcode.
       Full ring-0 → ring-3 token-stealing LPE chain on Windows 10. Covers null page mapping, SMEP state, shellcode stability.</div>
     </li>
-    <li class="research-item">
-      <a href="https://github.com/00xAuto/HEVD-UAF/tree/main" target="_blank" class="research-title">
-        The Windows Kernel Pool : Using HEVD's UAF vulnerabiltiy <span class="tag kernel">Kernel</span>
-      </a>
-      <div class="research-desc">A demonstration of how easy it is to escalate permissions with a UAF vulnerability. In this case, we are spraying the kernel heap (kernel pool).</div>
-    </li>
 
   </ul>
 </section>
@@ -302,6 +303,14 @@ html, body, .page, .page * {
     <button class="filter-btn" onclick="filterPosts('stack',this)">stack</button>
   </div>
   <ul class="post-list" id="post-list">
+    <li class="post-item" data-cat="kernel">
+      <div class="post-meta">2026 · kernel</div>
+      <div class="post-body">
+        <a class="post-link" href="https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup/tree/main">RTCore64.sys : CVE-2019-16098</a>
+        <div class="post-summary">Another Data only attack in a driver that is famously used for BYOVD cases. It takes input in a really interesting way...</div>
+      </div>
+    </li>
+
     <li class="post-item" data-cat="kernel">
       <div class="post-meta">2026 · kernel</div>
       <div class="post-body">
